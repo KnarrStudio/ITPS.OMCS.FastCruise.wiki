@@ -1,7 +1,15 @@
 ## Edit the Variables
+These are the primary variables that you would need to modify to make the script work in your location.
+
+##i# Software Checks
+This captures the versions of the software you select.  This uses the [Get-InstalledSoftware](https://github.com/KnarrStudio/ITPS.OMCS.Tools/blob/master/Scripts/Get-InstalledSoftware.ps1) script.  The parameters that are passed to the script are:
+- SoftwareName - Used to select the software you want to investigate
+- SortList - Used to sort the output.  In this case it is used to select the versions, but can also be sort by **_InstallDate_** or **_Name_**
+- 
+
 $SoftwareChecks = @(@('Adobe', 'Version'), @( 'Mozilla Firefox', 'Version'), @('McAfee Agent', 'Version')) #,@('VMware','Version'))
 
-$jsonFilePath = 'C:\Users\Erik.Arnesen\Documents\GitHub\KnarrStudio\Tools-DeskSideSupport\Scripts\computerlocation.json' 
+$jsonFilePath = '..\ConfigFiles\computerlocation.json' 
 
 ## Edit the splats to customize the script
 $FastCruiseSplat = @{
