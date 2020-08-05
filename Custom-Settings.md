@@ -7,11 +7,13 @@ This captures the versions of the software you select.  This uses the [Get-Insta
 - SortList - Used to sort the output.  In this case it is used to select the versions, but can also be sort by **_InstallDate_** or **_Name_**
 - 
 
+```
 $SoftwareChecks = @(@('Adobe', 'Version'), @( 'Mozilla Firefox', 'Version'), @('McAfee Agent', 'Version')) #,@('VMware','Version'))
-
 $jsonFilePath = '..\ConfigFiles\computerlocation.json' 
+```
 
 ## Edit the splats to customize the script
+```
 $FastCruiseSplat = @{
   FastCruiseReportPath = 'C:\temp\Report'
   FastCruiseFile       = 'FastCruise.csv'
@@ -22,14 +24,9 @@ $PDFApplicationTestSplat = @{
   TestProgram = "${env:ProgramFiles(x86)}\Adobe\Acrobat 2015\Acrobat\Acrobat.exe"
   ProcessName = 'Acrobat'
 }
-$PowerPointApplicationTestSplat = @{
-  TestFile    = '\\Server\Share\FastCruiseTestFile.pptx'
-  TestProgram = "${env:ProgramFiles(x86)}\Microsoft Office\Office16\POWERPNT.EXE"
-  ProcessName = 'POWERPNT'
-}
-<#$WordpadApplicationTestSplat = @{
+$WordpadApplicationTestSplat = @{
     TestFile    = "$env:windir\DtcInstall.log"
     TestProgram = "$env:ProgramFiles\Windows NT\Accessories\wordpad.exe"
     ProcessName = 'wordpad'
     }
-#>
+```
