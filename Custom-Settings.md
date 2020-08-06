@@ -7,13 +7,13 @@ This captures the versions of the software you select.  This uses the [Get-Insta
 - SortList - Used to sort the output.  In this case it is used to select the versions, but can also be sort by **_InstallDate_** or **_Name_**
 - 
 
-```
+``` PowerShell 
 $SoftwareChecks = @(@('Adobe', 'Version'), @( 'Mozilla Firefox', 'Version'), @('McAfee Agent', 'Version')) #,@('VMware','Version'))
 $jsonFilePath = '..\ConfigFiles\computerlocation.json' 
 ```
 
 ## Edit the splats to customize the script
-```
+``` PowerShell 
 $FastCruiseSplat = @{
   FastCruiseReportPath = 'C:\temp\Report'
   FastCruiseFile       = 'FastCruise.csv'
